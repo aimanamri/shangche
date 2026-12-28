@@ -1,0 +1,13 @@
+# Shangche
+
+> A free web app to practise Mandarin Chinese. It is for beginners in Malaysia who learn on the train. It works offline and has no account.
+
+The app has 18 topics with words, Pinyin, meanings in English, Malay and Japanese, stroke order and one short conversation each. It also has the HSK 1 to 3 word lists, reviews with spaced repetition, slang from Malaysia, Singapore and the Chinese internet, and links to YouTube videos.
+
+## Main pages
+
+- [App](%SITE%): topics, reviews, videos and progress
+- [Tones and Pinyin](%SITE%#/tones): the four tones and all syllables
+- [Type Chinese](%SITE%#/typing): keyboard setup for iPhone, Mac and Windows
+- [Slang](%SITE%#/slang/local): words from Malaysia and Singapore, with sources
+- [Disclaimer](%SITE%disclaimer.html): limits of the content and data use
