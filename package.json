@@ -1,0 +1,30 @@
+{
+  "name": "shangche",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mandarin practice for beginners that works offline.",
+  "homepage": "https://aimanamri.github.io/shangche/",
+  "scripts": {
+    "content": "uv run python -m tools.build",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:browser": "playwright test",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "hanzi-writer": "3.7.3",
+    "idb": "8.0.4",
+    "preact": "11.3.0",
+    "ts-fsrs": "6.0.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "hanzi-writer-data": "2.0.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}
