@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mockup B: Kopitiam street</title>
+<meta name="description" content="Mockup of a Mandarin learning app where each topic is a shop on an old Malaysian street.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#386641">
+<link rel="stylesheet" href="shared/base.css">
+<link rel="stylesheet" href="b-kopitiam-street.css">
+<script src="shared/hanzi-writer.min.js" defer></script>
+<script type="module" src="b-kopitiam-street.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Go to the menu</a>
+<nav class="tabs" aria-label="Main"></nav>
+
+<div class="screen" id="screen-today">
+  <header class="scene">
+    <div class="sky" aria-hidden="true"></div>
+    <div class="hills pixel" aria-hidden="true"></div>
+    <div class="topbar">
+      <p class="brand"><span lang="zh-Hans">上车</span> Shangche</p>
+      <p class="streak"></p>
+    </div>
+    <div class="street" role="group" aria-label="Street of topics" tabindex="-1"><div class="row"></div></div>
+    <button type="button" class="walk back" aria-label="Walk left"></button>
+    <button type="button" class="walk on" aria-label="Walk right"></button>
+  </header>
+
+  <main id="main">
+    <section class="board" aria-labelledby="shop-name"></section>
+    <section class="slip" aria-labelledby="slip-title"></section>
+    <section class="slang" aria-labelledby="slang-title"></section>
+    <section class="mock" aria-labelledby="mock-title">
+      <h2 id="mock-title">Mockup controls</h2>
+      <p>These buttons are for your review. The numbers are examples. Watch and Me are not in this mockup.</p>
+      <div class="mock-row"></div>
+      <p><a href="a-train-line.html">Open mockup A, Train line</a></p>
+    </section>
+  </main>
+</div>
+
+<main class="screen" id="screen-review" hidden><section class="review"></section></main>
+<dialog class="card" aria-label="Word card"></dialog>
+</body>
+</html>

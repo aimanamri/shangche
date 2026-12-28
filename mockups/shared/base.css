@@ -1,0 +1,33 @@
+/* Parts that both mockups share. Colours and type come from each mockup. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body, h1, h2, h3, p, ul, ol, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+button:disabled { cursor: default; }
+[hidden] { display: none !important; }
+.pixel { image-rendering: pixelated; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Hanzi with Pinyin above, like furigana */
+.zh { font-family: var(--font-zh); font-weight: 600; }
+ruby { ruby-align: center; }
+rt { font-family: var(--font-ui); font-weight: 500; font-size: max(.42em, 13px); line-height: 1.25; letter-spacing: 0; padding: 0 .12em; }
+:root[data-pinyin='off'] rt { visibility: hidden; }
+
+/* Word card: a sheet from the bottom on phones, a panel at the side on wide screens */
+dialog { width: 100%; max-width: none; max-height: none; border: 0; padding: 0; margin: 0; color: inherit; overscroll-behavior: contain; }
+dialog.card { position: fixed; inset: auto 0 0 0; max-height: 92dvh; overflow-y: auto; }
+dialog.card[open] { animation: sheet-up .28s cubic-bezier(.2, .8, .2, 1); }
+@keyframes sheet-up { from { transform: translateY(100%); } }
+.writer { display: grid; grid-template-columns: minmax(0, 220px) minmax(0, 1fr); align-items: center; }
+.pad { aspect-ratio: 1; max-width: 220px; touch-action: none; }
+.pad svg { display: block; }
+@media (min-width: 900px) {
+  dialog.card { inset: 0 0 0 auto; width: 460px; height: 100dvh; max-height: none; }
+  dialog.card[open] { animation-name: sheet-in; }
+  @keyframes sheet-in { from { transform: translateX(100%); } }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

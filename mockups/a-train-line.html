@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mockup A: Train line</title>
+<meta name="description" content="Mockup of a Mandarin learning app where each topic is a station on a train line.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#023047">
+<link rel="stylesheet" href="shared/base.css">
+<link rel="stylesheet" href="a-train-line.css">
+<script src="shared/hanzi-writer.min.js" defer></script>
+<script type="module" src="a-train-line.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Go to the lesson</a>
+<nav class="tabs" aria-label="Main"></nav>
+
+<div class="screen" id="screen-today">
+  <header class="scene" aria-label="A train crosses Kuala Lumpur">
+    <div class="sky" aria-hidden="true"></div>
+    <div class="orb pixel" aria-hidden="true"></div>
+    <div class="layer clouds pixel" aria-hidden="true"></div>
+    <div class="layer far pixel" aria-hidden="true"></div>
+    <div class="layer near pixel" aria-hidden="true"></div>
+    <div class="layer viaduct pixel" aria-hidden="true"></div>
+    <div class="train pixel" aria-hidden="true"></div>
+    <div class="layer trees pixel" aria-hidden="true"></div>
+    <div class="topbar">
+      <p class="brand"><span class="zh" lang="zh-Hans">上车</span> Shangche</p>
+      <p class="streak"></p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="station" aria-labelledby="station-name"></section>
+    <section class="today" aria-labelledby="today-title"></section>
+    <section class="words" aria-labelledby="words-title"></section>
+    <section class="line" aria-labelledby="line-title">
+      <h2 id="line-title">Your line</h2>
+      <p class="line-help">Tap a station and the train takes you there.</p>
+      <div class="map"><svg class="track" aria-hidden="true"><path class="track-all"/><path class="track-done"/></svg><ol class="stations"></ol></div>
+    </section>
+    <section class="slang" aria-labelledby="slang-title"></section>
+    <section class="mock" aria-labelledby="mock-title">
+      <h2 id="mock-title">Mockup controls</h2>
+      <p>These buttons are for your review. The numbers are examples. Watch and Me are not in this mockup.</p>
+      <div class="mock-row"></div>
+      <p><a href="b-kopitiam-street.html">Open mockup B, Kopitiam street</a></p>
+    </section>
+  </main>
+</div>
+
+<main class="screen" id="screen-review" hidden><section class="review"></section></main>
+<dialog class="card" aria-label="Word card"></dialog>
+</body>
+</html>
