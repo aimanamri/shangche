@@ -1,0 +1,41 @@
+{
+  "id": "time",
+  "order": 5,
+  "zh": "时间",
+  "py": "shí jiān",
+  "en": "Time",
+  "ms": "Masa",
+  "ja": "時間",
+  "checked": false,
+  "words": [
+    {"zh": "现在", "py": "xiàn zài", "en": "now", "ms": "sekarang", "ja": "今"},
+    {"zh": "今天", "py": "jīn tiān", "en": "today", "ms": "hari ini", "ja": "今日"},
+    {"zh": "明天", "py": "míng tiān", "en": "tomorrow", "ms": "esok", "ja": "明日"},
+    {"zh": "昨天", "py": "zuó tiān", "en": "yesterday", "ms": "semalam", "ja": "昨日"},
+    {"zh": "早上", "py": "zǎo shang", "en": "morning", "ms": "pagi", "ja": "朝"},
+    {"zh": "中午", "py": "zhōng wǔ", "en": "noon", "ms": "tengah hari", "ja": "昼"},
+    {"zh": "下午", "py": "xià wǔ", "en": "afternoon", "ms": "petang", "ja": "午後"},
+    {"zh": "晚上", "py": "wǎn shang", "en": "evening, night", "ms": "malam", "ja": "夜"},
+    {"zh": "星期一", "py": "xīng qī yī", "en": "Monday", "ms": "Isnin", "ja": "月曜日", "note": "The days are 星期 plus a number, from 一 (Monday) to 六 (Saturday)."},
+    {"zh": "星期天", "py": "xīng qī tiān", "en": "Sunday", "ms": "Ahad", "ja": "日曜日"},
+    {"zh": "周末", "py": "zhōu mò", "en": "weekend", "ms": "hujung minggu", "ja": "週末"},
+    {"zh": "年", "py": "nián", "en": "year", "ms": "tahun", "ja": "年"},
+    {"zh": "月", "py": "yuè", "en": "month", "ms": "bulan", "ja": "月"},
+    {"zh": "号", "py": "hào", "en": "day of the month, number", "ms": "hari bulan, nombor", "ja": "〜日、〜番", "note": "People say 号 for a date. In writing, 日 is also common."},
+    {"zh": "点", "py": "diǎn", "en": "o’clock", "ms": "pukul", "ja": "〜時", "note": "Three o’clock is 三点, not 三時."},
+    {"zh": "分钟", "py": "fēn zhōng", "en": "minute", "ms": "minit", "ja": "〜分間"},
+    {"zh": "小时", "py": "xiǎo shí", "en": "hour", "ms": "jam", "ja": "〜時間", "note": "小时 is a length of time. 三个小时 is three hours."},
+    {"zh": "生日", "py": "shēng rì", "en": "birthday", "ms": "hari jadi", "ja": "誕生日"},
+    {"zh": "每天", "py": "měi tiān", "en": "every day", "ms": "setiap hari", "ja": "毎日"},
+    {"zh": "什么时候", "py": "shén me shí hou", "en": "when", "ms": "bila", "ja": "いつ", "note": "In Malaysia and Singapore, people often say 几时 (jǐ shí)."},
+    {"zh": "现在几点？", "py": "xiàn zài jǐ diǎn", "en": "What time is it now?", "ms": "Sekarang pukul berapa?", "ja": "今、何時ですか。", "phrase": true},
+    {"zh": "我迟到了。", "py": "wǒ chí dào le", "en": "I am late.", "ms": "Saya lambat.", "ja": "遅刻しました。", "phrase": true},
+    {"zh": "等一下。", "py": "děng yí xià", "en": "Wait a moment.", "ms": "Tunggu kejap.", "ja": "ちょっと待って。", "phrase": true}
+  ],
+  "talk": [
+    {"who": "A", "zh": "现在几点？", "py": "xiàn zài jǐ diǎn", "en": "What time is it now?", "ms": "Sekarang pukul berapa?", "ja": "今、何時ですか。"},
+    {"who": "B", "zh": "三点半。", "py": "sān diǎn bàn", "en": "Half past three.", "ms": "Pukul tiga setengah.", "ja": "三時半です。"},
+    {"who": "A", "zh": "我们什么时候见面？", "py": "wǒ men shén me shí hou jiàn miàn", "en": "When do we meet?", "ms": "Kita jumpa bila?", "ja": "いつ会いますか。"},
+    {"who": "B", "zh": "星期六下午四点，好吗？", "py": "xīng qī liù xià wǔ sì diǎn hǎo ma", "en": "Saturday at 4 p.m., okay?", "ms": "Sabtu pukul empat petang, okey?", "ja": "土曜日の午後四時でいいですか。"}
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "greetings",
+  "order": 2,
+  "zh": "问候",
+  "py": "wèn hòu",
+  "en": "Greetings",
+  "ms": "Sapaan",
+  "ja": "あいさつ",
+  "checked": false,
+  "words": [
+    {"zh": "你好", "py": "nǐ hǎo", "en": "hello", "ms": "hai", "ja": "こんにちは", "note": "Two third tones together: the first one changes. You say ní hǎo."},
+    {"zh": "您好", "py": "nín hǎo", "en": "hello (polite)", "ms": "apa khabar (sopan)", "ja": "こんにちは（丁寧）", "note": "您 is the polite 你. Use it with older people and customers."},
+    {"zh": "早安", "py": "zǎo ān", "en": "good morning", "ms": "selamat pagi", "ja": "おはよう", "note": "Common in Malaysia, Singapore and Taiwan. In China, people also say 早上好."},
+    {"zh": "晚安", "py": "wǎn ān", "en": "good night", "ms": "selamat malam", "ja": "おやすみ"},
+    {"zh": "再见", "py": "zài jiàn", "en": "goodbye", "ms": "jumpa lagi", "ja": "さようなら"},
+    {"zh": "拜拜", "py": "bái bái", "en": "bye", "ms": "bye", "ja": "バイバイ"},
+    {"zh": "谢谢", "py": "xiè xie", "en": "thank you", "ms": "terima kasih", "ja": "ありがとう"},
+    {"zh": "不客气", "py": "bú kè qi", "en": "you are welcome", "ms": "sama-sama", "ja": "どういたしまして"},
+    {"zh": "对不起", "py": "duì bu qǐ", "en": "sorry", "ms": "minta maaf", "ja": "ごめんなさい"},
+    {"zh": "没关系", "py": "méi guān xi", "en": "it is okay", "ms": "tak apa", "ja": "大丈夫です", "note": "没关系 looks like 関係ない, but it is friendly. It means “no problem”."},
+    {"zh": "请问", "py": "qǐng wèn", "en": "excuse me, may I ask", "ms": "tumpang tanya", "ja": "すみません、お聞きします"},
+    {"zh": "请", "py": "qǐng", "en": "please", "ms": "tolong, sila", "ja": "どうぞ、お願いします"},
+    {"zh": "好久不见", "py": "hǎo jiǔ bú jiàn", "en": "long time no see", "ms": "lama tak jumpa", "ja": "お久しぶりです", "phrase": true},
+    {"zh": "你叫什么名字？", "py": "nǐ jiào shén me míng zi", "en": "What is your name?", "ms": "Nama awak apa?", "ja": "お名前は何ですか。", "phrase": true},
+    {"zh": "很高兴认识你。", "py": "hěn gāo xìng rèn shi nǐ", "en": "Nice to meet you.", "ms": "Seronok kenal awak.", "ja": "はじめまして、よろしく。", "phrase": true},
+    {"zh": "我会说一点中文。", "py": "wǒ huì shuō yì diǎn zhōng wén", "en": "I can speak a little Chinese.", "ms": "Saya boleh cakap Cina sikit.", "ja": "中国語を少し話せます。", "phrase": true},
+    {"zh": "请再说一次。", "py": "qǐng zài shuō yí cì", "en": "Please say it again.", "ms": "Tolong ulang sekali lagi.", "ja": "もう一度言ってください。", "phrase": true}
+  ],
+  "talk": [
+    {"who": "A", "zh": "你好，你叫什么名字？", "py": "nǐ hǎo nǐ jiào shén me míng zi", "en": "Hello, what is your name?", "ms": "Hai, nama awak apa?", "ja": "こんにちは。お名前は？"},
+    {"who": "B", "zh": "我叫小美。你呢？", "py": "wǒ jiào xiǎo měi nǐ ne", "en": "My name is Xiaomei. And you?", "ms": "Nama saya Xiaomei. Awak?", "ja": "小美です。あなたは？"},
+    {"who": "A", "zh": "我叫大卫。很高兴认识你。", "py": "wǒ jiào dà wèi hěn gāo xìng rèn shi nǐ", "en": "I am David. Nice to meet you.", "ms": "Saya David. Seronok kenal awak.", "ja": "デビッドです。はじめまして。"},
+    {"who": "B", "zh": "我也很高兴认识你。", "py": "wǒ yě hěn gāo xìng rèn shi nǐ", "en": "Nice to meet you too.", "ms": "Saya pun seronok kenal awak.", "ja": "こちらこそ、よろしく。"}
+  ]
+}

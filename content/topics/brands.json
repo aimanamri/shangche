@@ -1,0 +1,42 @@
+{
+  "id": "brands",
+  "order": 17,
+  "zh": "品牌",
+  "py": "pǐn pái",
+  "en": "Brands",
+  "ms": "Jenama",
+  "ja": "ブランド",
+  "checked": false,
+  "words": [
+    {"zh": "麦当劳", "py": "Mài dāng láo", "en": "McDonald’s", "ms": "McD", "ja": "マクドナルド"},
+    {"zh": "肯德基", "py": "Kěn dé jī", "en": "KFC", "ms": "KFC", "ja": "ケンタッキー"},
+    {"zh": "星巴克", "py": "Xīng bā kè", "en": "Starbucks", "ms": "Starbucks", "ja": "スターバックス", "note": "星 is a star. 巴克 copies the sound of “bucks”."},
+    {"zh": "可口可乐", "py": "Kě kǒu kě lè", "en": "Coca-Cola", "ms": "Coca-Cola", "ja": "コカ・コーラ", "note": "The characters mean “tasty” and “happy”."},
+    {"zh": "海底捞", "py": "Hǎi dǐ lāo", "en": "Haidilao hotpot", "ms": "Haidilao", "ja": "海底撈（火鍋店）"},
+    {"zh": "蜜雪冰城", "py": "Mì xuě bīng chéng", "en": "Mixue", "ms": "Mixue", "ja": "ミーシュー（ミルクティー店）", "note": "蜜 honey, 雪 snow, 冰 ice, 城 city."},
+    {"zh": "苹果", "py": "Píng guǒ", "en": "Apple; an apple", "ms": "Apple; epal", "ja": "アップル、りんご"},
+    {"zh": "三星", "py": "Sān xīng", "en": "Samsung", "ms": "Samsung", "ja": "サムスン", "note": "“Three stars”, the same meaning as in Korean."},
+    {"zh": "华为", "py": "Huá wéi", "en": "Huawei", "ms": "Huawei", "ja": "ファーウェイ"},
+    {"zh": "小米", "py": "Xiǎo mǐ", "en": "Xiaomi", "ms": "Xiaomi", "ja": "シャオミ", "note": "小米 is also millet, a small grain."},
+    {"zh": "微信", "py": "Wēi xìn", "en": "WeChat", "ms": "WeChat", "ja": "ウィーチャット", "note": "“Micro message”. You need it for many payments in China."},
+    {"zh": "支付宝", "py": "Zhī fù bǎo", "en": "Alipay", "ms": "Alipay", "ja": "アリペイ"},
+    {"zh": "抖音", "py": "Dǒu yīn", "en": "Douyin, the TikTok of China", "ms": "Douyin, TikTok China", "ja": "抖音（中国版TikTok）"},
+    {"zh": "小红书", "py": "Xiǎo hóng shū", "en": "Xiaohongshu, RedNote", "ms": "Xiaohongshu, RedNote", "ja": "小紅書（RED）", "note": "“Little red book”. Many people use it for travel and food tips."},
+    {"zh": "淘宝", "py": "Táo bǎo", "en": "Taobao", "ms": "Taobao", "ja": "タオバオ"},
+    {"zh": "滴滴", "py": "Dī dī", "en": "DiDi, the Grab of China", "ms": "DiDi, macam Grab", "ja": "ディディ（配車アプリ）"},
+    {"zh": "丰田", "py": "Fēng tián", "en": "Toyota", "ms": "Toyota", "ja": "トヨタ", "note": "Chinese reads the Japanese characters 豊田 in the Chinese way."},
+    {"zh": "本田", "py": "Běn tián", "en": "Honda", "ms": "Honda", "ja": "ホンダ"},
+    {"zh": "宝马", "py": "Bǎo mǎ", "en": "BMW", "ms": "BMW", "ja": "BMW", "note": "“Precious horse”."},
+    {"zh": "比亚迪", "py": "Bǐ yà dí", "en": "BYD", "ms": "BYD", "ja": "BYD"},
+    {"zh": "宜家", "py": "Yí jiā", "en": "IKEA", "ms": "IKEA", "ja": "イケア"},
+    {"zh": "优衣库", "py": "Yōu yī kù", "en": "Uniqlo", "ms": "Uniqlo", "ja": "ユニクロ"},
+    {"zh": "耐克", "py": "Nài kè", "en": "Nike", "ms": "Nike", "ja": "ナイキ"},
+    {"zh": "无印良品", "py": "Wú yìn liáng pǐn", "en": "Muji", "ms": "Muji", "ja": "無印良品", "note": "The same four characters as in Japanese, with Chinese sounds."}
+  ],
+  "talk": [
+    {"who": "A", "zh": "你想喝什么？", "py": "nǐ xiǎng hē shén me", "en": "What do you want to drink?", "ms": "Nak minum apa?", "ja": "何を飲みたいですか。"},
+    {"who": "B", "zh": "我们去蜜雪冰城吧，很便宜。", "py": "wǒ men qù Mì xuě bīng chéng ba hěn pián yi", "en": "Let us go to Mixue. It is cheap.", "ms": "Jom pergi Mixue, murah.", "ja": "ミーシューに行きましょう。安いですよ。"},
+    {"who": "A", "zh": "可以用支付宝吗？", "py": "kě yǐ yòng Zhī fù bǎo ma", "en": "Can I use Alipay?", "ms": "Boleh guna Alipay?", "ja": "アリペイは使えますか。"},
+    {"who": "B", "zh": "可以，微信也可以。", "py": "kě yǐ Wēi xìn yě kě yǐ", "en": "Yes, and WeChat too.", "ms": "Boleh, WeChat pun boleh.", "ja": "使えます。ウィーチャットも使えます。"}
+  ]
+}

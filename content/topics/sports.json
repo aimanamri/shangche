@@ -1,0 +1,37 @@
+{
+  "id": "sports",
+  "order": 16,
+  "zh": "运动",
+  "py": "yùn dòng",
+  "en": "Sports",
+  "ms": "Sukan",
+  "ja": "スポーツ",
+  "checked": false,
+  "words": [
+    {"zh": "运动", "py": "yùn dòng", "en": "sport, to exercise", "ms": "sukan, bersenam", "ja": "運動、スポーツ"},
+    {"zh": "足球", "py": "zú qiú", "en": "football", "ms": "bola sepak", "ja": "サッカー"},
+    {"zh": "篮球", "py": "lán qiú", "en": "basketball", "ms": "bola keranjang", "ja": "バスケットボール"},
+    {"zh": "羽毛球", "py": "yǔ máo qiú", "en": "badminton", "ms": "badminton", "ja": "バドミントン"},
+    {"zh": "乒乓球", "py": "pīng pāng qiú", "en": "table tennis", "ms": "ping pong", "ja": "卓球"},
+    {"zh": "网球", "py": "wǎng qiú", "en": "tennis", "ms": "tenis", "ja": "テニス"},
+    {"zh": "跑步", "py": "pǎo bù", "en": "to run, jogging", "ms": "berlari, jogging", "ja": "走る、ジョギング"},
+    {"zh": "游泳", "py": "yóu yǒng", "en": "to swim", "ms": "berenang", "ja": "泳ぐ、水泳"},
+    {"zh": "爬山", "py": "pá shān", "en": "to hike up a mountain", "ms": "panjat bukit, hiking", "ja": "山登り"},
+    {"zh": "骑车", "py": "qí chē", "en": "to ride a bicycle", "ms": "naik basikal", "ja": "自転車に乗る", "note": "In Malaysia and Singapore, a bicycle is often 脚车 (jiǎochē)."},
+    {"zh": "健身", "py": "jiàn shēn", "en": "to work out at the gym", "ms": "gym, workout", "ja": "ジムで鍛える"},
+    {"zh": "瑜伽", "py": "yú jiā", "en": "yoga", "ms": "yoga", "ja": "ヨガ"},
+    {"zh": "滑雪", "py": "huá xuě", "en": "to ski, to snowboard", "ms": "main ski", "ja": "スキーをする"},
+    {"zh": "比赛", "py": "bǐ sài", "en": "match, competition", "ms": "perlawanan", "ja": "試合"},
+    {"zh": "赢", "py": "yíng", "en": "to win", "ms": "menang", "ja": "勝つ"},
+    {"zh": "输", "py": "shū", "en": "to lose", "ms": "kalah", "ja": "負ける"},
+    {"zh": "加油！", "py": "jiā yóu", "en": "Come on! You can do it!", "ms": "Boleh! Semangat!", "ja": "がんばれ！", "note": "The word also means to fill up with petrol.", "phrase": true},
+    {"zh": "你会游泳吗？", "py": "nǐ huì yóu yǒng ma", "en": "Can you swim?", "ms": "Awak pandai berenang?", "ja": "泳げますか。", "phrase": true},
+    {"zh": "我们赢了！", "py": "wǒ men yíng le", "en": "We won!", "ms": "Kita menang!", "ja": "勝った！", "phrase": true}
+  ],
+  "talk": [
+    {"who": "A", "zh": "你喜欢什么运动？", "py": "nǐ xǐ huan shén me yùn dòng", "en": "Which sport do you like?", "ms": "Awak suka sukan apa?", "ja": "どんなスポーツが好きですか。"},
+    {"who": "B", "zh": "我喜欢打羽毛球。", "py": "wǒ xǐ huan dǎ yǔ máo qiú", "en": "I like to play badminton.", "ms": "Saya suka main badminton.", "ja": "バドミントンが好きです。"},
+    {"who": "A", "zh": "明天有比赛，你要看吗？", "py": "míng tiān yǒu bǐ sài nǐ yào kàn ma", "en": "There is a match tomorrow. Do you want to watch?", "ms": "Esok ada perlawanan, nak tengok?", "ja": "明日試合がありますが、見ますか。"},
+    {"who": "B", "zh": "要！马来西亚加油！", "py": "yào Mǎ lái xī yà jiā yóu", "en": "Yes! Go, Malaysia!", "ms": "Nak! Malaysia boleh!", "ja": "見ます！マレーシア、がんばれ！"}
+  ]
+}

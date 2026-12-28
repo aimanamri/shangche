@@ -1,0 +1,30 @@
+{
+  "id": "tones",
+  "order": 1,
+  "zh": "声调",
+  "py": "shēng diào",
+  "en": "Tones",
+  "ms": "Nada suara",
+  "ja": "声調",
+  "checked": false,
+  "words": [
+    {"zh": "妈", "py": "mā", "en": "mum", "ms": "mak", "ja": "お母さん", "note": "First tone: high and flat. Keep your voice up."},
+    {"zh": "麻", "py": "má", "en": "numbing, like Sichuan pepper", "ms": "kebas", "ja": "しびれる", "note": "Second tone: it goes up, like when you ask “Hah?”"},
+    {"zh": "马", "py": "mǎ", "en": "horse", "ms": "kuda", "ja": "馬", "note": "Third tone: low. It goes up only at the end, when you say it alone."},
+    {"zh": "骂", "py": "mà", "en": "to scold", "ms": "marah", "ja": "叱る", "note": "Fourth tone: it falls quickly, like a short “No!”"},
+    {"zh": "吗", "py": "ma", "en": "makes a yes or no question", "ms": "kata tanya, macam “ke?”", "ja": "〜ですか", "note": "Neutral tone: short and light. Put it at the end of the sentence."},
+    {"zh": "汤", "py": "tāng", "en": "soup", "ms": "sup", "ja": "スープ", "note": "In Japanese, 湯 is hot water. In Chinese, 汤 is soup."},
+    {"zh": "糖", "py": "táng", "en": "sugar, sweets", "ms": "gula", "ja": "砂糖、あめ"},
+    {"zh": "躺", "py": "tǎng", "en": "to lie down", "ms": "baring", "ja": "横になる"},
+    {"zh": "烫", "py": "tàng", "en": "very hot to touch", "ms": "panas melecur", "ja": "熱い（さわると）"},
+    {"zh": "你好", "py": "nǐ hǎo", "en": "hello", "ms": "hai", "ja": "こんにちは", "note": "Two third tones together: the first one changes. You say ní hǎo."},
+    {"zh": "不是", "py": "bú shì", "en": "is not, no", "ms": "bukan", "ja": "違います", "note": "不 is bù when it stands alone. Before a fourth tone it changes to bú."},
+    {"zh": "一个", "py": "yí gè", "en": "one (of something)", "ms": "satu", "ja": "一つ", "note": "一 is yī when you count. Before a fourth tone it changes to yí."}
+  ],
+  "talk": [
+    {"who": "A", "zh": "你是老师吗？", "py": "nǐ shì lǎo shī ma", "en": "Are you a teacher?", "ms": "Awak cikgu ke?", "ja": "先生ですか。"},
+    {"who": "B", "zh": "不是，我是学生。", "py": "bú shì wǒ shì xué sheng", "en": "No, I am a student.", "ms": "Bukan, saya pelajar.", "ja": "いいえ、学生です。"},
+    {"who": "A", "zh": "你好！", "py": "nǐ hǎo", "en": "Hello!", "ms": "Hai!", "ja": "こんにちは。"},
+    {"who": "B", "zh": "你好！", "py": "nǐ hǎo", "en": "Hello!", "ms": "Hai!", "ja": "こんにちは。"}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "numbers",
+  "order": 3,
+  "zh": "数字",
+  "py": "shù zì",
+  "en": "Numbers",
+  "ms": "Nombor",
+  "ja": "数字",
+  "checked": false,
+  "words": [
+    {"zh": "零", "py": "líng", "en": "zero", "ms": "kosong", "ja": "ゼロ"},
+    {"zh": "一", "py": "yī", "en": "one", "ms": "satu", "ja": "一", "note": "Before a fourth tone it becomes yí. Before other tones it becomes yì."},
+    {"zh": "二", "py": "èr", "en": "two (the number)", "ms": "dua", "ja": "二", "note": "Use 二 to count. Use 两 before a measure word: 两个, 两杯."},
+    {"zh": "两", "py": "liǎng", "en": "two (of something)", "ms": "dua (benda)", "ja": "二つの", "note": "两 is for an amount. “Two people” is 两个人, not 二个人."},
+    {"zh": "三", "py": "sān", "en": "three", "ms": "tiga", "ja": "三"},
+    {"zh": "四", "py": "sì", "en": "four", "ms": "empat", "ja": "四", "note": "It sounds close to 死 (sǐ), to die. Some lifts have no floor 4."},
+    {"zh": "五", "py": "wǔ", "en": "five", "ms": "lima", "ja": "五"},
+    {"zh": "六", "py": "liù", "en": "six", "ms": "enam", "ja": "六"},
+    {"zh": "七", "py": "qī", "en": "seven", "ms": "tujuh", "ja": "七"},
+    {"zh": "八", "py": "bā", "en": "eight", "ms": "lapan", "ja": "八", "note": "People like 8, because it sounds like 发 (fā), to become rich."},
+    {"zh": "九", "py": "jiǔ", "en": "nine", "ms": "sembilan", "ja": "九"},
+    {"zh": "十", "py": "shí", "en": "ten", "ms": "sepuluh", "ja": "十"},
+    {"zh": "十一", "py": "shí yī", "en": "eleven", "ms": "sebelas", "ja": "十一", "note": "The same method as in Japanese: ten, then one."},
+    {"zh": "二十", "py": "èr shí", "en": "twenty", "ms": "dua puluh", "ja": "二十"},
+    {"zh": "三十五", "py": "sān shí wǔ", "en": "thirty-five", "ms": "tiga puluh lima", "ja": "三十五"},
+    {"zh": "一百", "py": "yì bǎi", "en": "one hundred", "ms": "seratus", "ja": "百", "note": "Say 一 before 百. Japanese says only 百."},
+    {"zh": "一百零五", "py": "yì bǎi líng wǔ", "en": "one hundred and five", "ms": "seratus lima", "ja": "百五", "note": "Say 零 when a place in the middle is empty."},
+    {"zh": "两百", "py": "liǎng bǎi", "en": "two hundred", "ms": "dua ratus", "ja": "二百"},
+    {"zh": "一千", "py": "yì qiān", "en": "one thousand", "ms": "seribu", "ja": "千"},
+    {"zh": "五千", "py": "wǔ qiān", "en": "five thousand", "ms": "lima ribu", "ja": "五千"},
+    {"zh": "一万", "py": "yí wàn", "en": "ten thousand", "ms": "sepuluh ribu", "ja": "一万", "note": "The same as Japanese 一万. Chinese counts in groups of ten thousand."},
+    {"zh": "半", "py": "bàn", "en": "half", "ms": "separuh", "ja": "半分"},
+    {"zh": "几", "py": "jǐ", "en": "how many (a small number)", "ms": "berapa (sikit)", "ja": "いくつ"},
+    {"zh": "多少", "py": "duō shao", "en": "how many, how much", "ms": "berapa banyak", "ja": "どのくらい、いくら", "note": "In Japanese, 多少 means “a little”. In Chinese, it asks “how many?”"}
+  ],
+  "talk": [
+    {"who": "A", "zh": "你的电话号码是多少？", "py": "nǐ de diàn huà hào mǎ shì duō shao", "en": "What is your phone number?", "ms": "Nombor telefon awak berapa?", "ja": "電話番号は何番ですか。"},
+    {"who": "B", "zh": "零一二，三四五，六七八九。", "py": "líng yī èr sān sì wǔ liù qī bā jiǔ", "en": "0 1 2, 3 4 5, 6 7 8 9.", "ms": "0 1 2, 3 4 5, 6 7 8 9.", "ja": "012の345の6789です。"},
+    {"who": "A", "zh": "这个多少钱？", "py": "zhè ge duō shao qián", "en": "How much is this?", "ms": "Ini berapa?", "ja": "これはいくらですか。"},
+    {"who": "B", "zh": "两百五十块。", "py": "liǎng bǎi wǔ shí kuài", "en": "250.", "ms": "Dua ratus lima puluh.", "ja": "二百五十元です。"}
+  ]
+}

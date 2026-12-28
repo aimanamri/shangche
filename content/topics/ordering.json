@@ -1,0 +1,39 @@
+{
+  "id": "ordering",
+  "order": 9,
+  "zh": "点菜",
+  "py": "diǎn cài",
+  "en": "Ordering",
+  "ms": "Order makan",
+  "ja": "注文",
+  "checked": false,
+  "words": [
+    {"zh": "菜单", "py": "cài dān", "en": "menu", "ms": "menu", "ja": "メニュー"},
+    {"zh": "服务员", "py": "fú wù yuán", "en": "waiter, waitress", "ms": "pelayan", "ja": "店員"},
+    {"zh": "买单", "py": "mǎi dān", "en": "the bill, please; to pay", "ms": "bayar, kira", "ja": "お会計", "note": "In Malaysia and Singapore, you can also call 老板, 算钱 (suàn qián)."},
+    {"zh": "一份", "py": "yí fèn", "en": "one portion", "ms": "satu set", "ja": "一人前"},
+    {"zh": "一碗", "py": "yì wǎn", "en": "one bowl", "ms": "semangkuk", "ja": "一杯（お碗）"},
+    {"zh": "筷子", "py": "kuài zi", "en": "chopsticks", "ms": "penyepit", "ja": "箸"},
+    {"zh": "清真", "py": "qīng zhēn", "en": "halal", "ms": "halal", "ja": "ハラール", "note": "Look for 清真 on shop signs in China."},
+    {"zh": "猪肉", "py": "zhū ròu", "en": "pork", "ms": "daging babi", "ja": "豚肉", "note": "In Chinese, 猪 is a pig. In Japanese, 猪 is a wild boar."},
+    {"zh": "酒", "py": "jiǔ", "en": "alcohol", "ms": "arak", "ja": "お酒"},
+    {"zh": "花生", "py": "huā shēng", "en": "peanut", "ms": "kacang tanah", "ja": "落花生"},
+    {"zh": "过敏", "py": "guò mǐn", "en": "allergic", "ms": "alah, alergi", "ja": "アレルギー"},
+    {"zh": "请给我菜单。", "py": "qǐng gěi wǒ cài dān", "en": "Please give me the menu.", "ms": "Bagi saya menu, boleh?", "ja": "メニューをください。", "phrase": true},
+    {"zh": "我要这个。", "py": "wǒ yào zhè ge", "en": "I want this one.", "ms": "Saya nak yang ini.", "ja": "これをください。", "note": "Point at the menu and say this. It always works.", "phrase": true},
+    {"zh": "有清真的吗？", "py": "yǒu qīng zhēn de ma", "en": "Do you have halal food?", "ms": "Ada yang halal?", "ja": "ハラールのものはありますか。", "phrase": true},
+    {"zh": "里面有猪肉吗？", "py": "lǐ miàn yǒu zhū ròu ma", "en": "Is there pork in it?", "ms": "Ada babi tak dalam ni?", "ja": "豚肉が入っていますか。", "phrase": true},
+    {"zh": "我不吃猪肉。", "py": "wǒ bù chī zhū ròu", "en": "I do not eat pork.", "ms": "Saya tak makan babi.", "ja": "豚肉は食べません。", "phrase": true},
+    {"zh": "不要辣。", "py": "bú yào là", "en": "Not spicy, please.", "ms": "Tak nak pedas.", "ja": "辛くしないでください。", "phrase": true},
+    {"zh": "我对花生过敏。", "py": "wǒ duì huā shēng guò mǐn", "en": "I am allergic to peanuts.", "ms": "Saya alah kacang tanah.", "ja": "ピーナッツアレルギーです。", "phrase": true},
+    {"zh": "在这里吃。", "py": "zài zhè lǐ chī", "en": "To eat here.", "ms": "Makan sini.", "ja": "ここで食べます。", "phrase": true},
+    {"zh": "一共多少钱？", "py": "yí gòng duō shao qián", "en": "How much is it in total?", "ms": "Semua berapa?", "ja": "全部でいくらですか。", "phrase": true}
+  ],
+  "talk": [
+    {"who": "A", "zh": "请问，里面有猪肉吗？", "py": "qǐng wèn lǐ miàn yǒu zhū ròu ma", "en": "Excuse me, is there pork in it?", "ms": "Tumpang tanya, ada babi tak dalam ni?", "ja": "すみません、豚肉が入っていますか。"},
+    {"who": "B", "zh": "没有，这是鸡肉。", "py": "méi yǒu zhè shì jī ròu", "en": "No, this is chicken.", "ms": "Tak ada, ini ayam.", "ja": "いいえ、鶏肉です。"},
+    {"who": "A", "zh": "好，我要一份，不要辣。", "py": "hǎo wǒ yào yí fèn bú yào là", "en": "Okay, one portion, not spicy.", "ms": "Okey, nak satu, tak nak pedas.", "ja": "じゃあ、一つください。辛くしないで。"},
+    {"who": "B", "zh": "在这里吃，还是打包？", "py": "zài zhè lǐ chī hái shì dǎ bāo", "en": "To eat here or to take away?", "ms": "Makan sini ke bungkus?", "ja": "こちらで食べますか、お持ち帰りですか。"},
+    {"who": "A", "zh": "在这里吃。一共多少钱？", "py": "zài zhè lǐ chī yí gòng duō shao qián", "en": "To eat here. How much in total?", "ms": "Makan sini. Semua berapa?", "ja": "ここで食べます。全部でいくらですか。"}
+  ]
+}

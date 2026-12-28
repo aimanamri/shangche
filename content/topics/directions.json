@@ -1,0 +1,37 @@
+{
+  "id": "directions",
+  "order": 12,
+  "zh": "方向",
+  "py": "fāng xiàng",
+  "en": "Directions",
+  "ms": "Arah",
+  "ja": "道案内",
+  "checked": false,
+  "words": [
+    {"zh": "左边", "py": "zuǒ bian", "en": "left side", "ms": "sebelah kiri", "ja": "左側"},
+    {"zh": "右边", "py": "yòu bian", "en": "right side", "ms": "sebelah kanan", "ja": "右側"},
+    {"zh": "前面", "py": "qián miàn", "en": "in front, ahead", "ms": "depan", "ja": "前"},
+    {"zh": "后面", "py": "hòu miàn", "en": "behind", "ms": "belakang", "ja": "後ろ"},
+    {"zh": "旁边", "py": "páng biān", "en": "beside", "ms": "sebelah, tepi", "ja": "隣、そば"},
+    {"zh": "对面", "py": "duì miàn", "en": "opposite", "ms": "seberang", "ja": "向かい"},
+    {"zh": "这里", "py": "zhè lǐ", "en": "here", "ms": "sini", "ja": "ここ"},
+    {"zh": "那里", "py": "nà lǐ", "en": "there", "ms": "sana", "ja": "そこ、あそこ"},
+    {"zh": "哪里", "py": "nǎ lǐ", "en": "where", "ms": "mana", "ja": "どこ", "note": "那里 (nà lǐ) is there. 哪里 (nǎ lǐ) is where. Only the tone and 口 are different."},
+    {"zh": "路口", "py": "lù kǒu", "en": "junction", "ms": "simpang", "ja": "交差点"},
+    {"zh": "红绿灯", "py": "hóng lǜ dēng", "en": "traffic light", "ms": "lampu isyarat", "ja": "信号"},
+    {"zh": "远", "py": "yuǎn", "en": "far", "ms": "jauh", "ja": "遠い"},
+    {"zh": "近", "py": "jìn", "en": "near", "ms": "dekat", "ja": "近い"},
+    {"zh": "一直走。", "py": "yì zhí zǒu", "en": "Go straight.", "ms": "Jalan terus.", "ja": "まっすぐ行ってください。", "note": "In Chinese, 走 is to walk or go. To run is 跑 (pǎo).", "phrase": true},
+    {"zh": "左转。", "py": "zuǒ zhuǎn", "en": "Turn left.", "ms": "Pusing kiri.", "ja": "左に曲がってください。", "phrase": true},
+    {"zh": "右转。", "py": "yòu zhuǎn", "en": "Turn right.", "ms": "Pusing kanan.", "ja": "右に曲がってください。", "phrase": true},
+    {"zh": "洗手间在哪里？", "py": "xǐ shǒu jiān zài nǎ lǐ", "en": "Where is the toilet?", "ms": "Tandas kat mana?", "ja": "お手洗いはどこですか。", "phrase": true},
+    {"zh": "怎么去火车站？", "py": "zěn me qù huǒ chē zhàn", "en": "How do I get to the railway station?", "ms": "Macam mana nak pergi stesen kereta api?", "ja": "駅へはどう行きますか。", "phrase": true},
+    {"zh": "我迷路了。", "py": "wǒ mí lù le", "en": "I am lost.", "ms": "Saya sesat.", "ja": "道に迷いました。", "phrase": true}
+  ],
+  "talk": [
+    {"who": "A", "zh": "请问，怎么去地铁站？", "py": "qǐng wèn zěn me qù dì tiě zhàn", "en": "Excuse me, how do I get to the metro station?", "ms": "Tumpang tanya, macam mana nak pergi stesen MRT?", "ja": "すみません、地下鉄の駅へはどう行きますか。"},
+    {"who": "B", "zh": "一直走，到路口左转。", "py": "yì zhí zǒu dào lù kǒu zuǒ zhuǎn", "en": "Go straight, then turn left at the junction.", "ms": "Jalan terus, sampai simpang pusing kiri.", "ja": "まっすぐ行って、交差点を左に曲がってください。"},
+    {"who": "A", "zh": "远吗？", "py": "yuǎn ma", "en": "Is it far?", "ms": "Jauh ke?", "ja": "遠いですか。"},
+    {"who": "B", "zh": "不远，走路五分钟。", "py": "bù yuǎn zǒu lù wǔ fēn zhōng", "en": "Not far, a five-minute walk.", "ms": "Tak jauh, jalan kaki lima minit.", "ja": "近いです。歩いて五分です。"}
+  ]
+}

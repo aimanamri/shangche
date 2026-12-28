@@ -1,0 +1,39 @@
+{
+  "id": "places",
+  "order": 11,
+  "zh": "地点",
+  "py": "dì diǎn",
+  "en": "Places",
+  "ms": "Tempat",
+  "ja": "場所",
+  "checked": false,
+  "words": [
+    {"zh": "家", "py": "jiā", "en": "home", "ms": "rumah", "ja": "家"},
+    {"zh": "学校", "py": "xué xiào", "en": "school", "ms": "sekolah", "ja": "学校"},
+    {"zh": "公司", "py": "gōng sī", "en": "company, office", "ms": "syarikat", "ja": "会社", "note": "会社 is 公司 in Chinese. 社会 (shèhuì) is society, as in Japanese."},
+    {"zh": "医院", "py": "yī yuàn", "en": "hospital", "ms": "hospital", "ja": "病院", "note": "病院 is not used. In Chinese, 病 is illness."},
+    {"zh": "机场", "py": "jī chǎng", "en": "airport", "ms": "lapangan terbang", "ja": "空港"},
+    {"zh": "火车站", "py": "huǒ chē zhàn", "en": "railway station", "ms": "stesen kereta api", "ja": "駅", "note": "火车 is a train. 汽车 (qìchē) is a car, not a steam train."},
+    {"zh": "地铁站", "py": "dì tiě zhàn", "en": "metro station", "ms": "stesen MRT, LRT", "ja": "地下鉄の駅"},
+    {"zh": "酒店", "py": "jiǔ diàn", "en": "hotel", "ms": "hotel", "ja": "ホテル", "note": "酒店 has 酒 (alcohol), but it is a hotel, not a bar."},
+    {"zh": "餐厅", "py": "cān tīng", "en": "restaurant", "ms": "restoran", "ja": "レストラン"},
+    {"zh": "洗手间", "py": "xǐ shǒu jiān", "en": "toilet, restroom", "ms": "tandas", "ja": "お手洗い", "note": "手 is the hand. 手纸 (shǒuzhǐ) is toilet paper, not a letter."},
+    {"zh": "公园", "py": "gōng yuán", "en": "park", "ms": "taman", "ja": "公園"},
+    {"zh": "图书馆", "py": "tú shū guǎn", "en": "library", "ms": "perpustakaan", "ja": "図書館"},
+    {"zh": "清真寺", "py": "qīng zhēn sì", "en": "mosque", "ms": "masjid", "ja": "モスク"},
+    {"zh": "海边", "py": "hǎi biān", "en": "seaside", "ms": "tepi pantai", "ja": "海辺"},
+    {"zh": "办公室", "py": "bàn gōng shì", "en": "office", "ms": "pejabat", "ja": "事務所"},
+    {"zh": "楼上", "py": "lóu shàng", "en": "upstairs", "ms": "tingkat atas", "ja": "上の階"},
+    {"zh": "楼下", "py": "lóu xià", "en": "downstairs", "ms": "tingkat bawah", "ja": "下の階"},
+    {"zh": "里面", "py": "lǐ miàn", "en": "inside", "ms": "dalam", "ja": "中"},
+    {"zh": "外面", "py": "wài miàn", "en": "outside", "ms": "luar", "ja": "外"},
+    {"zh": "你在哪里？", "py": "nǐ zài nǎ lǐ", "en": "Where are you?", "ms": "Awak kat mana?", "ja": "どこにいますか。", "phrase": true},
+    {"zh": "我在家。", "py": "wǒ zài jiā", "en": "I am at home.", "ms": "Saya kat rumah.", "ja": "家にいます。", "phrase": true}
+  ],
+  "talk": [
+    {"who": "A", "zh": "你在哪里？", "py": "nǐ zài nǎ lǐ", "en": "Where are you?", "ms": "Awak kat mana?", "ja": "どこにいますか。"},
+    {"who": "B", "zh": "我在地铁站外面。你呢？", "py": "wǒ zài dì tiě zhàn wài miàn nǐ ne", "en": "I am outside the metro station. And you?", "ms": "Saya kat luar stesen MRT. Awak?", "ja": "地下鉄の駅の外です。あなたは？"},
+    {"who": "A", "zh": "我还在公司。", "py": "wǒ hái zài gōng sī", "en": "I am still at the office.", "ms": "Saya masih kat ofis.", "ja": "まだ会社にいます。"},
+    {"who": "B", "zh": "好，我在咖啡店等你。", "py": "hǎo wǒ zài kā fēi diàn děng nǐ", "en": "Okay, I will wait for you at the café.", "ms": "Okey, saya tunggu kat kafe.", "ja": "じゃあ、カフェで待っています。"}
+  ]
+}

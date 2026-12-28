@@ -1,0 +1,40 @@
+{
+  "id": "clothes",
+  "order": 14,
+  "zh": "衣服",
+  "py": "yī fu",
+  "en": "Clothes",
+  "ms": "Baju",
+  "ja": "服",
+  "checked": false,
+  "words": [
+    {"zh": "衣服", "py": "yī fu", "en": "clothes", "ms": "baju", "ja": "服"},
+    {"zh": "裤子", "py": "kù zi", "en": "trousers", "ms": "seluar", "ja": "ズボン"},
+    {"zh": "裙子", "py": "qún zi", "en": "skirt, dress", "ms": "skirt", "ja": "スカート"},
+    {"zh": "鞋子", "py": "xié zi", "en": "shoes", "ms": "kasut", "ja": "靴", "note": "In Chinese, 靴 (xuē) is only a boot."},
+    {"zh": "袜子", "py": "wà zi", "en": "socks", "ms": "stoking", "ja": "靴下"},
+    {"zh": "帽子", "py": "mào zi", "en": "hat, cap", "ms": "topi", "ja": "帽子"},
+    {"zh": "衬衫", "py": "chèn shān", "en": "shirt", "ms": "kemeja", "ja": "シャツ"},
+    {"zh": "外套", "py": "wài tào", "en": "jacket, coat", "ms": "jaket", "ja": "上着、コート"},
+    {"zh": "毛衣", "py": "máo yī", "en": "sweater", "ms": "baju sejuk", "ja": "セーター"},
+    {"zh": "牛仔裤", "py": "niú zǎi kù", "en": "jeans", "ms": "jeans", "ja": "ジーンズ", "note": "牛仔 is a cowboy."},
+    {"zh": "眼镜", "py": "yǎn jìng", "en": "glasses", "ms": "cermin mata", "ja": "眼鏡"},
+    {"zh": "手表", "py": "shǒu biǎo", "en": "watch", "ms": "jam tangan", "ja": "腕時計"},
+    {"zh": "包", "py": "bāo", "en": "bag", "ms": "beg", "ja": "かばん"},
+    {"zh": "雨伞", "py": "yǔ sǎn", "en": "umbrella", "ms": "payung", "ja": "傘"},
+    {"zh": "头巾", "py": "tóu jīn", "en": "headscarf", "ms": "tudung", "ja": "ヒジャブ、スカーフ"},
+    {"zh": "穿", "py": "chuān", "en": "to wear (clothes, shoes)", "ms": "pakai (baju)", "ja": "着る、はく", "note": "Use 穿 for clothes and shoes. Use 戴 for hats, glasses and watches."},
+    {"zh": "戴", "py": "dài", "en": "to wear (hat, glasses, watch)", "ms": "pakai (topi, jam)", "ja": "かぶる、かける、つける"},
+    {"zh": "红色", "py": "hóng sè", "en": "red", "ms": "merah", "ja": "赤"},
+    {"zh": "白色", "py": "bái sè", "en": "white", "ms": "putih", "ja": "白"},
+    {"zh": "黑色", "py": "hēi sè", "en": "black", "ms": "hitam", "ja": "黒"},
+    {"zh": "可以试穿吗？", "py": "kě yǐ shì chuān ma", "en": "Can I try it on?", "ms": "Boleh cuba?", "ja": "試着してもいいですか。", "phrase": true},
+    {"zh": "有大一点的吗？", "py": "yǒu dà yì diǎn de ma", "en": "Do you have a bigger one?", "ms": "Ada besar sikit?", "ja": "もう少し大きいのはありますか。", "phrase": true}
+  ],
+  "talk": [
+    {"who": "A", "zh": "这件衣服可以试穿吗？", "py": "zhè jiàn yī fu kě yǐ shì chuān ma", "en": "Can I try on this top?", "ms": "Boleh cuba baju ni?", "ja": "この服、試着してもいいですか。"},
+    {"who": "B", "zh": "可以。你穿什么号？", "py": "kě yǐ nǐ chuān shén me hào", "en": "Yes. What size do you wear?", "ms": "Boleh. Awak pakai saiz apa?", "ja": "どうぞ。サイズはいくつですか。"},
+    {"who": "A", "zh": "中号。有黑色的吗？", "py": "zhōng hào yǒu hēi sè de ma", "en": "Medium. Do you have it in black?", "ms": "Saiz M. Ada warna hitam?", "ja": "Mサイズです。黒はありますか。"},
+    {"who": "B", "zh": "有，你等一下。", "py": "yǒu nǐ děng yí xià", "en": "Yes, wait a moment.", "ms": "Ada, tunggu kejap.", "ja": "ありますよ。少々お待ちください。"}
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "likes",
+  "order": 13,
+  "zh": "喜好",
+  "py": "xǐ hào",
+  "en": "Likes and dislikes",
+  "ms": "Suka, tak suka",
+  "ja": "好き嫌い",
+  "checked": false,
+  "words": [
+    {"zh": "喜欢", "py": "xǐ huan", "en": "to like", "ms": "suka", "ja": "好き"},
+    {"zh": "爱", "py": "ài", "en": "to love", "ms": "sayang, cinta", "ja": "愛する、大好き"},
+    {"zh": "讨厌", "py": "tǎo yàn", "en": "to dislike, annoying", "ms": "benci, menyampah", "ja": "嫌い、いやだ"},
+    {"zh": "觉得", "py": "jué de", "en": "to think, to feel", "ms": "rasa", "ja": "思う、感じる"},
+    {"zh": "最", "py": "zuì", "en": "most", "ms": "paling", "ja": "一番、最も"},
+    {"zh": "有意思", "py": "yǒu yì si", "en": "interesting", "ms": "menarik", "ja": "面白い", "note": "意思 alone is “meaning”. With 有, it is “interesting”."},
+    {"zh": "无聊", "py": "wú liáo", "en": "boring, bored", "ms": "bosan", "ja": "つまらない、退屈"},
+    {"zh": "好看", "py": "hǎo kàn", "en": "good-looking, good to watch", "ms": "cantik, best", "ja": "きれい、見て面白い"},
+    {"zh": "好听", "py": "hǎo tīng", "en": "nice to listen to", "ms": "sedap didengar", "ja": "（音が）きれい"},
+    {"zh": "音乐", "py": "yīn yuè", "en": "music", "ms": "muzik", "ja": "音楽", "note": "乐 is yuè in music and lè in happy (快乐)."},
+    {"zh": "电影", "py": "diàn yǐng", "en": "film", "ms": "wayang, filem", "ja": "映画"},
+    {"zh": "游戏", "py": "yóu xì", "en": "game", "ms": "game", "ja": "ゲーム"},
+    {"zh": "爱好", "py": "ài hào", "en": "hobby", "ms": "hobi", "ja": "趣味", "note": "趣味 (qùwèi) in Chinese is “interest, fun”, not a hobby."},
+    {"zh": "你喜欢什么？", "py": "nǐ xǐ huan shén me", "en": "What do you like?", "ms": "Awak suka apa?", "ja": "何が好きですか。", "phrase": true},
+    {"zh": "我不太喜欢。", "py": "wǒ bú tài xǐ huan", "en": "I do not like it much.", "ms": "Saya tak berapa suka.", "ja": "あまり好きではありません。", "phrase": true},
+    {"zh": "我超喜欢！", "py": "wǒ chāo xǐ huan", "en": "I love it!", "ms": "Suka gila!", "ja": "超好き！", "note": "超 works the same as in casual Japanese.", "phrase": true},
+    {"zh": "还可以。", "py": "hái kě yǐ", "en": "It is okay, not bad.", "ms": "Bolehlah.", "ja": "まあまあです。", "phrase": true}
+  ],
+  "talk": [
+    {"who": "A", "zh": "你的爱好是什么？", "py": "nǐ de ài hào shì shén me", "en": "What is your hobby?", "ms": "Hobi awak apa?", "ja": "趣味は何ですか。"},
+    {"who": "B", "zh": "我喜欢听音乐。你呢？", "py": "wǒ xǐ huan tīng yīn yuè nǐ ne", "en": "I like to listen to music. And you?", "ms": "Saya suka dengar muzik. Awak?", "ja": "音楽を聴くのが好きです。あなたは？"},
+    {"who": "A", "zh": "我最喜欢看电影。", "py": "wǒ zuì xǐ huan kàn diàn yǐng", "en": "I like films the most.", "ms": "Saya paling suka tengok wayang.", "ja": "映画を見るのが一番好きです。"},
+    {"who": "B", "zh": "那我们周末去看电影吧！", "py": "nà wǒ men zhōu mò qù kàn diàn yǐng ba", "en": "Then let us watch a film this weekend!", "ms": "Kalau macam tu, hujung minggu jom tengok wayang!", "ja": "じゃあ、週末に映画を見に行きましょう。"}
+  ]
+}

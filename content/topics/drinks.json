@@ -1,0 +1,36 @@
+{
+  "id": "drinks",
+  "order": 8,
+  "zh": "饮料",
+  "py": "yǐn liào",
+  "en": "Drinks",
+  "ms": "Minuman",
+  "ja": "飲み物",
+  "checked": false,
+  "words": [
+    {"zh": "咖啡", "py": "kā fēi", "en": "coffee", "ms": "kopi", "ja": "コーヒー", "note": "Japanese writes 珈琲. The characters are different, but the sound is close."},
+    {"zh": "茶", "py": "chá", "en": "tea", "ms": "teh", "ja": "お茶", "note": "The same character as in Japanese: 茶."},
+    {"zh": "水", "py": "shuǐ", "en": "water", "ms": "air", "ja": "水", "note": "In Japanese, 水 is cold and お湯 is hot. In Chinese, 水 can be hot or cold."},
+    {"zh": "热水", "py": "rè shuǐ", "en": "hot water", "ms": "air panas", "ja": "お湯", "note": "Many people in China drink hot water every day."},
+    {"zh": "牛奶", "py": "niú nǎi", "en": "milk", "ms": "susu", "ja": "牛乳", "note": "Japanese writes 牛乳. Chinese uses 奶 in place of 乳."},
+    {"zh": "奶茶", "py": "nǎi chá", "en": "milk tea", "ms": "teh susu", "ja": "ミルクティー", "note": "You know 茶 already. 奶 adds the milk."},
+    {"zh": "豆浆", "py": "dòu jiāng", "en": "soy milk", "ms": "air tauhu", "ja": "豆乳", "note": "Japanese writes 豆乳. The first character is the same."},
+    {"zh": "果汁", "py": "guǒ zhī", "en": "juice", "ms": "jus", "ja": "ジュース"},
+    {"zh": "可乐", "py": "kě lè", "en": "cola", "ms": "cola", "ja": "コーラ", "note": "The characters mean “can be happy”."},
+    {"zh": "美禄", "py": "měi lù", "en": "Milo", "ms": "Milo", "ja": "ミロ", "note": "This is the brand name on the Milo pack."},
+    {"zh": "拉茶", "py": "lā chá", "en": "teh tarik", "ms": "teh tarik", "ja": "テータリック", "note": "拉 is to pull, the same idea as tarik."},
+    {"zh": "椰子水", "py": "yē zi shuǐ", "en": "coconut water", "ms": "air kelapa", "ja": "ココナッツウォーター"},
+    {"zh": "珍珠奶茶", "py": "zhēn zhū nǎi chá", "en": "bubble tea", "ms": "teh boba", "ja": "タピオカミルクティー", "note": "珍珠 are pearls."},
+    {"zh": "渴", "py": "kě", "en": "thirsty", "ms": "dahaga", "ja": "のどが渇いた"},
+    {"zh": "我要一杯咖啡。", "py": "wǒ yào yì bēi kā fēi", "en": "I would like a cup of coffee.", "ms": "Nak kopi satu.", "ja": "コーヒーを一杯ください。", "note": "一 is yī when it stands alone. Before 杯 it changes to yì.", "phrase": true},
+    {"zh": "少糖", "py": "shǎo táng", "en": "less sugar", "ms": "kurang manis", "ja": "砂糖少なめ", "note": "少 and 糖 have the same meaning in Japanese: few, sugar.", "phrase": true},
+    {"zh": "不要冰", "py": "bú yào bīng", "en": "no ice", "ms": "tak nak ais", "ja": "氷なし", "note": "不 is bù when it stands alone. Before a fourth tone it changes to bú.", "phrase": true},
+    {"zh": "打包", "py": "dǎ bāo", "en": "take away", "ms": "bungkus, tapau", "ja": "持ち帰り", "note": "You know this word already. Malaysian “tapau” is the Cantonese way to say 打包.", "phrase": true}
+  ],
+  "talk": [
+    {"who": "A", "zh": "你好，要喝什么？", "py": "nǐ hǎo yào hē shén me", "en": "Hello, what would you like to drink?", "ms": "Hai, nak minum apa?", "ja": "いらっしゃいませ。お飲み物は？"},
+    {"who": "B", "zh": "我要一杯奶茶，少糖。", "py": "wǒ yào yì bēi nǎi chá shǎo táng", "en": "One milk tea, less sugar, please.", "ms": "Teh susu satu, kurang manis.", "ja": "ミルクティーを一杯、砂糖少なめで。"},
+    {"who": "A", "zh": "要冰吗？", "py": "yào bīng ma", "en": "Do you want ice?", "ms": "Nak ais?", "ja": "氷は入れますか。"},
+    {"who": "B", "zh": "不要冰。我要打包，谢谢。", "py": "bú yào bīng wǒ yào dǎ bāo xiè xie", "en": "No ice. To take away, thank you.", "ms": "Tak nak ais. Bungkus ya, terima kasih.", "ja": "氷なしで。持ち帰りでお願いします。"}
+  ]
+}

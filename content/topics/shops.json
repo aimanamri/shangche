@@ -1,0 +1,38 @@
+{
+  "id": "shops",
+  "order": 10,
+  "zh": "商店",
+  "py": "shāng diàn",
+  "en": "Shops",
+  "ms": "Kedai",
+  "ja": "お店",
+  "checked": false,
+  "words": [
+    {"zh": "商店", "py": "shāng diàn", "en": "shop", "ms": "kedai", "ja": "店"},
+    {"zh": "超市", "py": "chāo shì", "en": "supermarket", "ms": "pasar raya", "ja": "スーパー"},
+    {"zh": "便利店", "py": "biàn lì diàn", "en": "convenience store", "ms": "kedai serbaneka", "ja": "コンビニ"},
+    {"zh": "商场", "py": "shāng chǎng", "en": "shopping mall", "ms": "shopping mall", "ja": "ショッピングモール"},
+    {"zh": "药店", "py": "yào diàn", "en": "pharmacy", "ms": "farmasi", "ja": "薬局"},
+    {"zh": "书店", "py": "shū diàn", "en": "bookshop", "ms": "kedai buku", "ja": "本屋"},
+    {"zh": "面包店", "py": "miàn bāo diàn", "en": "bakery", "ms": "kedai roti", "ja": "パン屋"},
+    {"zh": "咖啡店", "py": "kā fēi diàn", "en": "coffee shop, café", "ms": "kafe", "ja": "カフェ", "note": "The old Malaysian kopitiam is 咖啡店 too. “Tiam” is 店 in Hokkien."},
+    {"zh": "银行", "py": "yín háng", "en": "bank", "ms": "bank", "ja": "銀行", "note": "行 is háng here. In 行李 and 不行 it is xíng."},
+    {"zh": "市场", "py": "shì chǎng", "en": "market", "ms": "pasar", "ja": "市場"},
+    {"zh": "理发店", "py": "lǐ fà diàn", "en": "hair salon, barber", "ms": "kedai gunting rambut", "ja": "美容院、床屋"},
+    {"zh": "便宜", "py": "pián yi", "en": "cheap", "ms": "murah", "ja": "安い", "note": "In Japanese, 便宜 (bengi) is “convenience”. In Chinese, it is “cheap”."},
+    {"zh": "贵", "py": "guì", "en": "expensive", "ms": "mahal", "ja": "高い"},
+    {"zh": "打折", "py": "dǎ zhé", "en": "to have a discount", "ms": "ada diskaun", "ja": "割引する", "note": "打八折 is 20% off: you pay 80%."},
+    {"zh": "钱", "py": "qián", "en": "money", "ms": "duit", "ja": "お金"},
+    {"zh": "现金", "py": "xiàn jīn", "en": "cash", "ms": "tunai", "ja": "現金"},
+    {"zh": "太贵了！", "py": "tài guì le", "en": "Too expensive!", "ms": "Mahalnya!", "ja": "高すぎます。", "phrase": true},
+    {"zh": "可以便宜一点吗？", "py": "kě yǐ pián yi yì diǎn ma", "en": "Can you make it a little cheaper?", "ms": "Boleh murah sikit?", "ja": "少し安くしてもらえますか。", "phrase": true},
+    {"zh": "我只是看看。", "py": "wǒ zhǐ shì kàn kan", "en": "I am just looking.", "ms": "Tengok-tengok je.", "ja": "見ているだけです。", "phrase": true},
+    {"zh": "可以刷卡吗？", "py": "kě yǐ shuā kǎ ma", "en": "Can I pay by card?", "ms": "Boleh bayar guna kad?", "ja": "カードは使えますか。", "phrase": true}
+  ],
+  "talk": [
+    {"who": "A", "zh": "你好，这个多少钱？", "py": "nǐ hǎo zhè ge duō shao qián", "en": "Hello, how much is this?", "ms": "Hai, ini berapa?", "ja": "すみません、これはいくらですか。"},
+    {"who": "B", "zh": "八十块。", "py": "bā shí kuài", "en": "Eighty.", "ms": "Lapan puluh.", "ja": "八十元です。"},
+    {"who": "A", "zh": "太贵了！可以便宜一点吗？", "py": "tài guì le kě yǐ pián yi yì diǎn ma", "en": "Too expensive! Can you make it cheaper?", "ms": "Mahalnya! Boleh murah sikit?", "ja": "高いです。少し安くなりませんか。"},
+    {"who": "B", "zh": "好吧，六十块。", "py": "hǎo ba liù shí kuài", "en": "All right, sixty.", "ms": "Okeylah, enam puluh.", "ja": "じゃあ、六十元で。"}
+  ]
+}

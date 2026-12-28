@@ -1,0 +1,34 @@
+{
+  "id": "seasons",
+  "order": 15,
+  "zh": "季节",
+  "py": "jì jié",
+  "en": "Seasons",
+  "ms": "Musim",
+  "ja": "季節",
+  "checked": false,
+  "words": [
+    {"zh": "春天", "py": "chūn tiān", "en": "spring", "ms": "musim bunga", "ja": "春"},
+    {"zh": "夏天", "py": "xià tiān", "en": "summer", "ms": "musim panas", "ja": "夏"},
+    {"zh": "秋天", "py": "qiū tiān", "en": "autumn", "ms": "musim luruh", "ja": "秋"},
+    {"zh": "冬天", "py": "dōng tiān", "en": "winter", "ms": "musim sejuk", "ja": "冬"},
+    {"zh": "雨季", "py": "yǔ jì", "en": "rainy season", "ms": "musim hujan, tengkujuh", "ja": "雨季"},
+    {"zh": "天气", "py": "tiān qì", "en": "weather", "ms": "cuaca", "ja": "天気"},
+    {"zh": "热", "py": "rè", "en": "hot", "ms": "panas", "ja": "暑い、熱い"},
+    {"zh": "冷", "py": "lěng", "en": "cold", "ms": "sejuk", "ja": "寒い、冷たい"},
+    {"zh": "凉快", "py": "liáng kuai", "en": "pleasantly cool", "ms": "sejuk nyaman", "ja": "涼しい"},
+    {"zh": "太阳", "py": "tài yáng", "en": "sun", "ms": "matahari", "ja": "太陽"},
+    {"zh": "下雨", "py": "xià yǔ", "en": "to rain", "ms": "hujan", "ja": "雨が降る", "note": "下 is to go down. Rain and snow both “go down”: 下雨, 下雪."},
+    {"zh": "下雪", "py": "xià xuě", "en": "to snow", "ms": "salji turun", "ja": "雪が降る"},
+    {"zh": "刮风", "py": "guā fēng", "en": "to be windy", "ms": "berangin", "ja": "風が吹く"},
+    {"zh": "今天很热。", "py": "jīn tiān hěn rè", "en": "It is hot today.", "ms": "Hari ni panas.", "ja": "今日は暑いです。", "phrase": true},
+    {"zh": "外面下雨了。", "py": "wài miàn xià yǔ le", "en": "It is raining outside.", "ms": "Dah hujan kat luar.", "ja": "外は雨が降ってきました。", "phrase": true},
+    {"zh": "马来西亚没有冬天。", "py": "Mǎ lái xī yà méi yǒu dōng tiān", "en": "Malaysia has no winter.", "ms": "Malaysia tak ada musim sejuk.", "ja": "マレーシアには冬がありません。", "phrase": true}
+  ],
+  "talk": [
+    {"who": "A", "zh": "今天天气怎么样？", "py": "jīn tiān tiān qì zěn me yàng", "en": "How is the weather today?", "ms": "Cuaca hari ni macam mana?", "ja": "今日の天気はどうですか。"},
+    {"who": "B", "zh": "很热，下午会下雨。", "py": "hěn rè xià wǔ huì xià yǔ", "en": "Very hot, and it will rain in the afternoon.", "ms": "Panas, petang nanti hujan.", "ja": "とても暑いです。午後は雨が降ります。"},
+    {"who": "A", "zh": "你喜欢什么季节？", "py": "nǐ xǐ huan shén me jì jié", "en": "Which season do you like?", "ms": "Awak suka musim apa?", "ja": "どの季節が好きですか。"},
+    {"who": "B", "zh": "我喜欢冬天，因为可以看雪。", "py": "wǒ xǐ huan dōng tiān yīn wèi kě yǐ kàn xuě", "en": "I like winter, because I can see snow.", "ms": "Saya suka musim sejuk, sebab boleh tengok salji.", "ja": "冬が好きです。雪が見られるからです。"}
+  ]
+}
