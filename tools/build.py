@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 OUT = ROOT / "public" / "data"
 AUDIO = CONTENT / "audio"
+VOICE = CONTENT / "voice"
 STROKES = ROOT / "node_modules" / "hanzi-writer-data"
 LANGS = ("en", "ms", "ja")
 SECTIONS = ("start", "hsk1", "hsk2", "hsk3", "local", "net", "film")
@@ -51,11 +52,18 @@ def hsk(level: int) -> list[Entry]:
 
 
 def all_words() -> set[str]:
-    """Collect each word that can have a recording. Phrases have none."""
+    """Collect each word. The function `sentences` collects the phrases."""
     words = {w["zh"] for t in topics() for w in t["words"] if not w.get("phrase")}
     words |= {t["zh"] for t in topics()}
     words |= {w["zh"] for level in (1, 2, 3) for w in hsk(level)}
     return words | {s["zh"] for s in load(CONTENT / "slang.json")}
+
+
+def sentences() -> set[str]:
+    """Collect each phrase, each line of a conversation and each slang example."""
+    found = {w["zh"] for t in topics() for w in t["words"] if w.get("phrase")}
+    found |= {row["zh"] for t in topics() for row in t["talk"]}
+    return found | {s["example"]["zh"] for s in load(CONTENT / "slang.json")}
 
 
 def check_entry(entry: Entry, langs: tuple[str, ...], known: set[str]) -> list[str]:
@@ -104,6 +112,17 @@ def check_videos(rows: list[dict], topic_ids: set[str]) -> list[str]:
     return found
 
 
+def recordings() -> dict[str, bytes]:
+    """Read the recording of each word and sentence. Mr. Chen is first, a human recording is second."""
+    data, index = (VOICE / "voice.bin").read_bytes(), load(VOICE / "index.json")
+    found = {zh: data[start : start + size] for zh, (start, size) in index.items()}
+    for zh in all_words() - found.keys():
+        path = AUDIO / "w" / f"{file_key(zh)}.mp3"
+        if path.exists():
+            found[zh] = path.read_bytes()
+    return found
+
+
 def write_audio(core: set[str], hsk2: set[str], hsk3: set[str]) -> None:
     """Join the recordings into four packs, and write an index.
 
@@ -112,17 +131,19 @@ def write_audio(core: set[str], hsk2: set[str], hsk3: set[str]) -> None:
     """
     index: dict[str, dict] = {"w": {}, "s": {}, "packs": {}}
     tones = {f"{s}{n}" for s in TONE_SYLLABLES for n in range(1, 5)}
-    syllables = {p.stem: p for p in sorted((AUDIO / "s").glob("*.mp3"))}
-    packs: dict[str, list[tuple[str, str, Path]]] = {"core": [], "hsk2": [], "hsk3": [], "syllables": []}
+    syllables = {p.stem: p.read_bytes() for p in sorted((AUDIO / "s").glob("*.mp3"))}
+    voice = recordings()
+    packs: dict[str, list[tuple[str, str, bytes]]] = {"core": [], "hsk2": [], "hsk3": [], "syllables": []}
     for name, words in (("core", core), ("hsk2", hsk2 - core), ("hsk3", hsk3 - hsk2 - core)):
-        files = ((zh, AUDIO / "w" / f"{file_key(zh)}.mp3") for zh in sorted(words))
-        packs[name] += [("w", zh, path) for zh, path in files if path.exists()]
-    for key, path in syllables.items():
-        packs["core" if key in tones else "syllables"].append(("s", key, path))
+        packs[name] += [("w", zh, voice[zh]) for zh in sorted(words) if zh in voice]
+        silent = sorted(words - voice.keys())
+        if silent:
+            print(f"  {name}: the device voice says {len(silent)} texts: {' '.join(silent)}")
+    for key, sound in syllables.items():
+        packs["core" if key in tones else "syllables"].append(("s", key, sound))
     for name, rows in packs.items():
         data = bytearray()
-        for kind, key, path in rows:
-            sound = path.read_bytes()
+        for kind, key, sound in rows:
             index[kind][key] = [name, len(data), len(sound)]
             data += sound
         (OUT / f"audio-{name}.bin").write_bytes(data)
@@ -179,7 +200,8 @@ def main() -> None:
     write("slang.json", slang)
     write("videos.json", videos)
     first = [*lines, *words, *levels[1], *slang]
-    write_audio(*({str(w["zh"]) for w in rows} for rows in (first, levels[2], levels[3])))
+    names = [{str(w["zh"]) for w in rows} for rows in (first, levels[2], levels[3])]
+    write_audio(names[0] | sentences(), *names[1:])
     core = hanzi(first)
     missing = write_strokes("strokes1.json", core)
     missing += write_strokes("strokes2.json", hanzi(levels[2]) - core)

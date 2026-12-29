@@ -64,10 +64,10 @@ The browser tests need one download: `npx playwright install chromium webkit`.
 - **Add a word:** add it to `content/topics/<topic>.json`. Write one Pinyin syllable for each character, with spaces: `kā fēi`.
 - **Add slang:** add it to `content/slang.json` with two sources from different sites.
 - **Add a video:** add it to `content/videos.json`.
-- **Add recordings for new words:** run `uv run python -m tools.fetch_audio`.
+- **Add recordings for new words and sentences:** run `uv run python -m tools.make_voice`. It needs `ffmpeg` and an ElevenLabs key in the variable `ELEVENLABS_API_KEY`. Without a recording, the app uses the voice of the device.
 - **Move the site:** change `homepage` in `package.json`.
 - **Release:** change `version` in `package.json` and add the changes to `src/changes.json`.
 
 ## Content licences
 
-The recordings are from [audio-cmn](https://github.com/hugolpz/audio-cmn) (CC BY-SA 4.0). The stroke data uses the Arphic Public License. The About page has all credits, and `public/licences/` has the licence texts.
+The syllable recordings are from [audio-cmn](https://github.com/hugolpz/audio-cmn) (CC BY-SA 4.0). Words and sentences use the voice "Mr. Chen" from ElevenLabs. These recordings are only for use in this app. The [ElevenLabs terms](https://elevenlabs.io/creative-terms) do not allow you to share them as single audio files. The stroke data uses the Arphic Public License. The About page has all credits, and `public/licences/` has the licence texts.
