@@ -135,7 +135,7 @@ function speak(text: string, rate: number): Promise<void> {
 // The list of voices loads later in some browsers.
 if ('speechSynthesis' in window) speechSynthesis.getVoices();
 
-/** Tells if a word has a human recording. */
+/** Tells if a word or a sentence has a recording. */
 export const hasRecording = async (zh: string): Promise<boolean> => zh in (await audioIndex()).w;
 /** Says a word or a phrase. It uses the recording first and the device voice second. */
 export async function say(zh: string, slow = false): Promise<void> {
