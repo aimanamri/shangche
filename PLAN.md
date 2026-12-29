@@ -1,6 +1,6 @@
 # Mandarin learning PWA: implementation plan
 
-Status on 2026-12-29: phases 1 to 9 are built from mockup A. Open: publishing, the phrase audio samples, the check of the Malay and Japanese text, and phase 10. Plan date: 2026-12-28.
+Status on 2026-12-29: phases 1 to 9 are built from mockup A. The site is live, and phase 10 (weekly video task) runs each Sunday. Open: the check of the Malay and Japanese text. Plan date: 2026-12-28.
 
 Working name: **Shangche 上车 (shàngchē)**, "get on the train or bus". You learn on your commute, so the name fits. In internet slang, 上车 can also mean "join in". You can change the name before phase 2.
 
@@ -139,7 +139,7 @@ shangche/
 | Stroke order | hanzi-writer-data | Arphic Public License | 653 of 653 characters, 0.6 MB compressed |
 | Word audio | hugolpz/audio-cmn, human voices | CC BY-SA 4.0 (README) | 895 of 978 words, 3.7 MB |
 | Tone audio | hugolpz/audio-cmn | CC BY-SA 4.0 (README) | 1,707 syllables, 7.8 MB |
-| Phrase audio | Kokoro v1.1-zh, made once on your Mac | Apache-2.0 | Not tested |
+| Word and phrase audio | ElevenLabs, voice Mr. Chen (your choice, 2026-12-29). It replaces Kokoro and the word audio above. | ElevenLabs terms: only inside the app, not as single files | `eleven_v3` in lists. One take: about 75% of the single characters had a clear tone. After a choice from several takes: 345 of 355 |
 
 - The HSK list has 22 fewer words than the official total. I will compare it with the official PDF and explain each difference.
 - Licence credits go on the About page.
@@ -204,7 +204,7 @@ My working time is about 10 to 15 minutes for phase 1. Phases 2 to 9 are about 2
 | GitHub account | `aimanamri` (your choice, 2026-12-28) |
 | Meaning language at first start | English |
 | New packages | The packages in section 5 only |
-| Phrase audio | Kokoro, after a security check of its packages |
+| Word and phrase audio | ElevenLabs, voice Mr. Chen (your choice, 2026-12-29) |
 | CI | One workflow for checks and one for the Pages deploy |
 
 ## 10. Sources
